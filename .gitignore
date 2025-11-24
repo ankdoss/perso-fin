@@ -1,0 +1,85 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*_test
+*.test
+*.out
+ner-sample-agent
+sample-agent
+combined-agent
+/server
+
+# Go
+vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+output/
+tmp/
+temp/
+
+# Model cache
+models/
+.cache/
+
+# Environment
+.env
+.env.local
+*.pem
+*.key
+google-*.json
+
+# OS
+Thumbs.db
+
+# Go workspace files (COMMITTED for pure workspace approach)
+# go.work and go.work.sum MUST be tracked in git for workspace to work in CI/CD
+
+agents/pani-agent/config.yaml
+agents/pani-agent/google.json
+tools/global-scraper/outs
+tools/global-scraper/ins

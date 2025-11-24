@@ -1,0 +1,6 @@
+docling==2.61.2
+docling-core==2.51.1
+docling-ibm-models==3.10.2
+docling-parse==4.7.1
+pydantic>=2.0.0
+functions-framework>=3.9.0
